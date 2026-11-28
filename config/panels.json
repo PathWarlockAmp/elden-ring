@@ -1,0 +1,10 @@
+{
+  "product": "Elden Ring Trainer",
+  "build": "1.16.2",
+  "panels": [
+    "resources",
+    "character",
+    "world"
+  ],
+  "apply": "on-toggle"
+}
