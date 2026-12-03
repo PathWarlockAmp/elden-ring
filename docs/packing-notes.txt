@@ -1,0 +1,16 @@
+# packing notes
+
+01 verify 1.16.2 66b5
+02 upload 1.16.2 e826
+03 cut 1.16.2 2ad0
+04 mirror 1.16.2 c3bc
+05 stage 1.16.2 7b28
+06 patch 1.16.2 f0dd
+07 tag 1.16.2 0cbc
+08 verify 1.16.2 6f64
+09 upload 1.16.2 5c3c
+10 cut 1.16.2 edc2
+11 mirror 1.16.2 e560
+12 stage 1.16.2 4a2f
+13 patch 1.16.2 980b
+14 tag 1.16.2 f68e
